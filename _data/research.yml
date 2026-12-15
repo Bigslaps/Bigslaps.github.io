@@ -2,15 +2,15 @@ working_papers:
   - title: Municipal Finance Volatility
     status: Working paper · In progress
     people: Mentored by Xavier Gabaix · Harvard
-    summary: Research on municipal finance volatility.
+    summary: Uses a San Francisco pilot dataset to calibrate a Monte Carlo power analysis for municipal finance research.
   - title: Infrastructure and Wildlife Movement in Silicon Valley
     status: Research in progress
     people: UC Berkeley · Mentored by Neville Tarapoorvala
     summary: Geospatial research examining how transportation infrastructure and urban development shape wildlife movement and ecological connectivity.
   - title: Urban Wildlife and Infrastructure
     status: Submitted to Nature Cities
-    people: Urban wildlife · Bay Area
-    summary: Research using camera-trap observations and geospatial analysis to study urban wildlife and infrastructure.
+    people: Mohsen Bayati, Rodolfo Dirzo, and Gretchen Daily
+    summary: Studies how neighborhood density, wealth, and infrastructure relate to observed coyote sightings in Santa Clara County.
 
 paper_assistantships:
   - title: Local Business Taxation
