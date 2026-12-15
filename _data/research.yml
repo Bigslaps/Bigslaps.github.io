@@ -1,0 +1,34 @@
+working_papers:
+  - title: Municipal Finance Volatility
+    status: Working paper · In progress
+    people: Mentored by Xavier Gabaix · Harvard
+    summary: Research on municipal finance volatility.
+  - title: Infrastructure and Wildlife Movement in Silicon Valley
+    status: Research in progress
+    people: UC Berkeley · Mentored by Neville Tarapoorvala
+    summary: Geospatial research examining how transportation infrastructure and urban development shape wildlife movement and ecological connectivity.
+  - title: Urban Wildlife and Infrastructure
+    status: Submitted to Nature Cities
+    people: Urban wildlife · Bay Area
+    summary: Research using camera-trap observations and geospatial analysis to study urban wildlife and infrastructure.
+
+paper_assistantships:
+  - title: Local Business Taxation
+    status: Stanford GSB · Research assistantship
+    people: Rebecca Lester and Alina Pfrang
+    summary: Research assistance on local business taxation.
+
+other_research:
+  - title: Municipal Finance Strategy for Los Gatos
+    status: Town of Los Gatos
+    people: With Justin Marlowe · University of Chicago
+    summary: Evaluated municipal revenue and financing options, including business taxes, parcel taxes, regional public-safety arrangements, and municipal bonds.
+  - title: Affordable Housing Finance in Santa Clara County
+    status: Santa Clara County
+    people: District 5 Supervisor’s Office
+    summary: Evaluated long-term funding mechanisms for affordable housing with student collaborators.
+  - title: California Local Tax Policy Research
+    status: Stanford Tax Lab
+    people: Local taxation · Firm behavior
+    summary: Built municipal tax data and analytical tools to study local tax competitiveness and firm responses to policy.
+
