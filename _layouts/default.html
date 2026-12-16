@@ -6,11 +6,6 @@
 <link rel="stylesheet" href="/assets/css/site.css">
 {% if page.url == '/research/' %}<script defer src="/assets/js/site.js"></script>{% endif %}
 </head><body><a class="skip" href="#main">Skip to content</a>
-{% unless page.url == '/' %}<header><a class="signature" href="/">Arnav Singhal</a><nav aria-label="Main navigation">
-<a href="/research/"{% if page.url == '/research/' %} aria-current="page"{% endif %}>Research</a>
-<a href="/conferences/"{% if page.url == '/conferences/' %} aria-current="page"{% endif %}>Conferences</a>
-<a href="/courses/"{% if page.url == '/courses/' %} aria-current="page"{% endif %}>Courses</a>
-<a href="/contact/"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact</a>
-</nav></header>{% endunless %}
+{% unless page.url == '/' %}<header class="site-header"><a class="return" href="/">Menu</a><a class="signature" href="/">Arnav Singhal</a></header>{% endunless %}
 <main id="main"{% if page.url == '/' %} class="menu-page"{% endif %}>{{ content }}</main>
 {% unless page.url == '/' %}<footer>Arnav Singhal <a href="https://www.linkedin.com/in/arnav-singhal-b7b2ab3a6/">LinkedIn ↗</a></footer>{% endunless %}</body></html>

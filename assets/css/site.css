@@ -81,3 +81,10 @@ main:not(.menu-page)>h1{font-size:clamp(2.5rem,4vw,4rem);font-weight:700;letter-
 .menu-links a{font-size:clamp(2.35rem,6.3svh,3.6rem)}
 .group{grid-template-columns:1fr;gap:0}
 }
+.site-header{position:sticky;top:0;z-index:10;min-height:56px;background:var(--paper);padding:0;max-width:1088px;margin:auto;flex-direction:row;align-items:center}
+.site-header .return,.site-header .signature{font-size:.94rem;font-weight:700;min-height:56px;display:flex;align-items:center}
+.site-header .return{color:var(--ruby)}
+main:not(.menu-page){padding-top:clamp(30px,5vw,65px)}
+.group{display:block;padding-top:24px}
+.group h2{font-size:1.35rem;margin:0 0 15px}
+.group article{max-width:760px}
