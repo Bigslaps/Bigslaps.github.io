@@ -1,15 +1,23 @@
 ---
 layout: default
-title: Home
+title: Arnav Singhal
 permalink: /
 ---
 
-<div class="home"><section class="bio"><h1>Arnav<br>Singhal</h1>
-<p>I study how cities raise revenue and how urban infrastructure shapes wildlife movement.</p>
-<p>At the <a href="https://stax.stanford.edu/">Stanford GSB Tax Lab</a>, I work on local business taxation. In Silicon Valley, I use wildlife sightings and camera traps to study where animals move through developed areas.</p></section>
-<nav class="directory" aria-label="Explore the site">
-<a href="/research/"><strong>Research</strong><span>Papers, assistantships, and policy projects</span><i aria-hidden="true">↗</i></a>
-<a href="/conferences/"><strong>Conferences</strong><span>Public economics and urban wildlife</span><i aria-hidden="true">↗</i></a>
-<a href="/courses/"><strong>Courses</strong><span>Research computing at Stanford GSB</span><i aria-hidden="true">↗</i></a>
-<a href="/contact/"><strong>Contact</strong><span>Email and LinkedIn</span><i aria-hidden="true">↗</i></a>
-</nav></div>
+<div class="spread">
+  <figure class="photo" aria-label="Portrait space reserved"></figure>
+  <div class="profile">
+    <h1 class="intro-name">Arnav Singhal</h1>
+    <p class="intro-role">Research assistant at the <a href="https://stax.stanford.edu/">Stanford GSB Tax Lab</a>.</p>
+    <div class="bio-block">
+      <p class="intro-lead">I study local public finance and how urban infrastructure affects wildlife movement.</p>
+      <div class="reach"><a href="mailto:arnavsgl@stanford.edu">arnavsgl@stanford.edu</a><a href="https://www.linkedin.com/in/arnav-singhal-b7b2ab3a6/">LinkedIn ↗</a></div>
+    </div>
+  </div>
+  <nav class="menu-links" aria-label="Explore the site">
+    <a href="/research/">Research</a>
+    <a href="/conferences/">Conferences</a>
+    <a href="/courses/">Courses</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+</div>
