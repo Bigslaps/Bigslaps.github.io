@@ -30,7 +30,7 @@ export const person = {
   last: 'Singhal',
   role: 'Research Assistant',
   statement:
-    'I study how government policies and infrastructure shape communities, affecting people, wildlife, and the broader economy.',
+    'My research is in public and urban economics. I study how local taxation and public infrastructure shape firm behavior, fiscal stability, and the use of urban space.',
   emails: {
     stanford: 'arnavsgl@stanford.edu',
     personal: 'arnav.a.singhal@gmail.com',
@@ -38,7 +38,7 @@ export const person = {
   linkedin: 'https://www.linkedin.com/in/arnav-singhal-b7b2ab3a6/',
   location: 'Stanford, CA',
   field: 'Economics',
-  lenses: 'Spatial economics · Fiscal economics',
+  lenses: 'Public economics · Urban and spatial economics',
 }
 
 export const affiliations = [
@@ -48,8 +48,8 @@ export const affiliations = [
 ]
 
 export const about = [
-  'I am a research assistant at the Stanford Graduate School of Business, where I work with the Stanford GSB Tax Lab on local business taxation and municipal fiscal policy, and with the Hoover Institution’s State and Local Governance Initiative.',
-  'My urban wildlife research draws on sightings, camera traps, and geospatial data to study movement through developed areas of Silicon Valley. I also work on municipal finance and housing policy projects with local governments.',
+  'I am a research assistant at the Stanford Graduate School of Business, affiliated with the Stanford GSB Tax Lab and the Hoover Institution’s State and Local Governance Initiative. My research sits in public and urban economics, and asks how local governments raise revenue and how the built environment allocates space among people, firms, and wildlife.',
+  'On the fiscal side, I study how concentrated municipal tax bases transmit firm-level shocks into revenue volatility, how firms respond to local taxation on the intensive and extensive margins, and how local business tax structures can be designed under uncertainty about those responses. On the spatial side, I combine large-scale occurrence records with geospatial modeling to measure how impervious cover and green infrastructure shape habitat connectivity across metropolitan regions. My policy work has been presented to the California Department of Tax and Fee Administration and the California Department of Finance.',
 ]
 
 export const projects: Project[] = [
@@ -60,7 +60,7 @@ export const projects: Project[] = [
     short: 'Where pavement and missing green space break wildlife corridors, from 18,249 coyote sightings in nine North American regions.',
     summary:
       'Using wildlife-agency and community records of 18,249 coyote sightings across nine North American urban regions, this paper models how urban density, pavement, and green space relate to where people and wildlife meet. Sighting odds fall below half their peak beyond 57% impervious cover and peak within 50 m of creeks or green spaces in all nine regions. These findings inform maps of 1,001 potential connectivity corridors, showing where greening would close gaps, for cities and wildlife agencies to prioritize.',
-    status: 'Submitted to Nature Cities',
+    status: 'Under review, Nature Cities',
     people: 'Mohsen Bayati, Rodolfo Dirzo, and Gretchen Daily',
     org: 'Stanford',
     category: 'Working paper',
@@ -72,10 +72,10 @@ export const projects: Project[] = [
     id: 'muni-volatility',
     track: 'fiscal',
     title: 'The Granular Origins of Fiscal Risk',
-    short: 'A Monte Carlo power analysis for municipal finance research, calibrated on San Francisco data.',
+    short: 'Whether concentration in municipal business-tax bases drives revenue volatility, across six U.S. cities.',
     summary:
-      'Uses a San Francisco pilot dataset to calibrate a Monte Carlo power analysis for municipal finance research.',
-    status: 'Working paper · In progress',
+      'Examines whether concentration within municipal business-tax bases contributes to fiscal instability. Using an original dataset built from public records requests, municipal financial reports, and work with local finance departments, the paper studies six municipalities from 2019 to 2024: Los Angeles and San Francisco, CA; Kent, WA; Wilmington, DE; and Blue Ash and Kettering, OH. Concentration is measured by the top ten taxpayers\' combined payment share and cross-checked against 12 municipality-year Herfindahl-Hirschman Index observations. Preliminary estimates across the five cities with comparable taxpayer-level measures show a positive correlation (ρ = 0.695) between initial concentration and subsequent revenue volatility, though the relationship is sensitive to sample composition. Los Angeles shows low volatility despite heavy concentration within certain business classifications, pointing to a distinction between taxpayer and sectoral concentration. The findings suggest tax-base diversification matters for fiscal resilience and revenue forecasting.',
+    status: 'Work in progress · Preliminary results',
     people: 'Mentored by Xavier Gabaix',
     org: 'Harvard',
     category: 'Working paper',
@@ -89,8 +89,8 @@ export const projects: Project[] = [
     title: 'Wildlife Behavior in Response to Urbanization, Santa Clara County',
     short: 'How transportation infrastructure and development shape wildlife movement and connectivity.',
     summary:
-      'Geospatial research examining how transportation infrastructure and urban development shape wildlife movement and ecological connectivity.',
-    status: 'Research in progress',
+      'Examines how transportation infrastructure and the intensity of urban development shape wildlife movement and ecological connectivity in Santa Clara County, using geospatial occurrence data and spatial modeling.',
+    status: 'Work in progress',
     people: 'Mentored by Neville Tarapoorvala',
     org: 'UC Berkeley',
     category: 'Working paper',
@@ -113,11 +113,12 @@ export const projects: Project[] = [
     seed: 0.0,
   },
   {
-    id: 'optimal-tax-estimator',
+    id: 'optimal-tax-structures',
     track: 'fiscal',
-    title: 'Optimal Taxation Estimator',
-    short: 'Advised by Scott Masterson, Becky Lester, and Ben Lockwood (UPenn Wharton).',
-    summary: 'An optimal taxation estimator, advised by Scott Masterson, Becky Lester, and Ben Lockwood of the Wharton School at the University of Pennsylvania.',
+    title: 'Optimal Taxation Structures',
+    short: 'An optimal-tax framework that weighs firms\' total tax burden, location policy, and movement through ETI analysis.',
+    summary:
+      'An optimal-tax framework built from the policymaker\'s perspective: pick one policy and find how to optimize it. It looks at the total tax burden on businesses and estimates the elasticity of taxable income (ETI) on two margins, the intensive margin of how firms respond in place and the extensive margin of whether they move, taking local policy into account. Rather than relying on a single baseline elasticity (around 0.3), it treats each parameter as uncertain, drawing from an assumed multivariate distribution with a covariance matrix informed by published firm-elasticity estimates. It then distills the resulting distribution of revenue and policy outcomes into usable bounds, such as the 5th and 95th percentiles across the joint distribution, to show how likely a given structure is to deliver.',
     status: 'Project',
     people: 'Scott Masterson, Becky Lester, and Ben Lockwood (UPenn Wharton)',
     peopleLabel: 'Advisors',
@@ -127,14 +128,30 @@ export const projects: Project[] = [
     seed: 6.4,
   },
   {
+    id: 'tax-sentiment',
+    track: 'fiscal',
+    title: 'Tax Sentiment Analysis',
+    short: 'Sentiment analysis of 10,000+ hours of tax-related data on the Stanford GPU cluster (Yens).',
+    summary:
+      'Ran a tax sentiment analysis on more than 10,000 hours of data using the Stanford GSB GPU cluster (Yens), fine-tuning FinBERT and RoBERTa models. Built on the Stanford GSB DARC program, which covered SLURM batch jobs, GPU workflows, Python, and LLM APIs.',
+    status: 'AI & computational research',
+    people: 'Stanford GSB, Yens GPU cluster',
+    peopleLabel: 'Resources',
+    org: 'Stanford GSB',
+    category: 'Policy work',
+    visual: 5,
+    seed: 3.3,
+  },
+  {
     id: 'lbt-dashboard',
     track: 'fiscal',
     title: 'Local Business Tax Dashboard',
-    short: 'Presented to the head of the CDTFA and brought to the California State Capitol in Sacramento.',
+    short: 'Covers 100 Central California municipalities. Presented to CDTFA Director Nick Maduros and brought to Sacramento.',
     summary:
-      'A local business tax (LBT) dashboard, presented to the head of the California Department of Tax and Fee Administration (CDTFA) and brought to the California State Capitol in Sacramento.',
-    status: 'Presented to CDTFA · California State Capitol',
-    people: 'Stanford GSB Tax Lab',
+      'A municipal finance dashboard covering 100 municipalities in Central California, with tools for estimating taxation structures and comparing how confidential tax structures are used in other municipalities. Presented to Nick Maduros, Director of the California Department of Tax and Fee Administration (CDTFA), and brought to Sacramento to advise the California Department of Finance.',
+    status: 'Presented to CDTFA Director Nick Maduros · Brought to Sacramento',
+    people: 'Arnav Singhal, lead researcher · Stanford GSB Tax Lab',
+    peopleLabel: 'Team',
     org: 'Stanford GSB',
     category: 'Policy work',
     visual: 4,
@@ -143,7 +160,7 @@ export const projects: Project[] = [
   {
     id: 'los-gatos',
     track: 'fiscal',
-    title: 'Municipal Finance Strategy for Los Gatos',
+    title: 'Taxation Modeling for the Town of Los Gatos',
     short: 'Revenue and financing options for the Town of Los Gatos.',
     summary:
       'Evaluated municipal revenue and financing options, including business taxes, parcel taxes, regional public-safety arrangements, and municipal bonds.',
@@ -160,7 +177,7 @@ export const projects: Project[] = [
     track: 'fiscal',
     title: 'Affordable Housing Finance in Santa Clara County',
     short: 'Long-term funding mechanisms for affordable housing.',
-    summary: 'Evaluated long-term funding mechanisms for affordable housing with student collaborators.',
+    summary: 'An evaluation of long-term funding mechanisms for affordable housing, prepared for the Santa Clara County District 5 Supervisor’s Office.',
     status: 'Policy research',
     people: 'Santa Clara County, District 5 Supervisor’s Office',
     org: 'Abe-Koga Office, D5',
@@ -211,6 +228,33 @@ export const conferences = [
   },
 ]
 
+export const media = [
+  {
+    outlet: 'NPR',
+    title: 'Where Do Coyotes Live in Silicon Valley? These Teens Are Mapping Their Movements',
+    when: 'December 5, 2025',
+    url: 'https://www.kqed.org/science/1999491/where-do-coyotes-live-in-silicon-valley-these-teens-are-mapping-their-movements',
+  },
+  {
+    outlet: 'NBC Bay Area',
+    title: 'Television segment on the Silicon Valley Wildlife Group',
+    when: 'Video clip',
+    url: 'https://drive.google.com/file/d/1686h6ivw0MAwC6dePY0jAlNb1IJWLRa8/view',
+  },
+  {
+    outlet: 'SFGate',
+    title: 'Blue-eyed coyotes photographed in the Bay Area',
+    when: 'Article',
+    url: 'https://www.sfgate.com/local/article/blue-eyed-coyotes-bay-area-photography-sighting-21089560.php',
+  },
+  {
+    outlet: 'The Mercury News',
+    title: 'Los Gatos teenagers use photos, website to track wildlife and educate public',
+    when: 'July 23, 2025',
+    url: 'https://www.mercurynews.com/2025/07/23/los-gatos-teenagers-use-photos-website-to-track-wildlife-and-educate-public/',
+  },
+]
+
 export const course = {
   org: 'Stanford GSB DARC',
   title: 'Yens Onboarding 2026',
@@ -226,27 +270,17 @@ export const tracks: { id: Track; num: string; title: string; kicker: string; bo
   {
     id: 'spatial',
     num: '01',
-    title: 'Spatial Economics',
-    kicker: 'Infrastructure & environment, through spatial modeling',
-    body: 'How roads, development, and land use shape where people and wildlife move. I combine sightings, camera traps, and geospatial data to study how infrastructure affects communities and ecosystems.',
-    methods: ['GIS', 'Spatial modeling', 'Camera trapping', 'Statistics'],
+    title: 'Urban and Spatial Economics',
+    kicker: 'Infrastructure, land use & the environment',
+    body: 'How the built environment allocates space. I use large-scale occurrence data and geospatial models to measure how impervious cover, transportation networks, and green infrastructure shape connectivity across metropolitan regions.',
+    methods: ['Geospatial modeling', 'Occurrence data', 'Connectivity analysis', 'Econometrics'],
   },
   {
     id: 'fiscal',
     num: '02',
-    title: 'Fiscal Economics',
-    kicker: 'Public finance, local taxation & firm behavior',
-    body: 'How local governments raise and spend money, and how firms respond. I build municipal tax data and tools, study tax competition, and evaluate revenue and financing options with cities and counties.',
-    methods: ['Municipal tax data', 'Monte Carlo', 'Revenue analysis', 'Policy evaluation'],
+    title: 'Public Economics',
+    kicker: 'Local taxation, fiscal risk & firm behavior',
+    body: 'How local governments raise revenue and how firms respond. I study tax-base concentration and revenue volatility, estimate firm responses to local taxation, and design tax structures that account for uncertainty in those responses.',
+    methods: ['Administrative tax data', 'ETI estimation', 'Monte Carlo simulation', 'Concentration indices'],
   },
 ]
-
-/** The progression tree: one root, two branches that converge. */
-export const path = {
-  root: 'Boy Scouts',
-  branches: [
-    { label: 'Spatial', steps: ['Outdoor curiosity', 'Wildlife photography', 'Camera trapping', 'Ecological data', 'GIS + spatial analysis', 'Statistics & modeling'] },
-    { label: 'Fiscal', steps: ['Civic service', 'Youth government', 'Municipal governance', 'Budgets / revenue', 'Fiscal policy', 'Tax competition'] },
-  ],
-  trunk: ['Spatial Economics', 'Firm behavior + public finance', 'Economics / Investment'],
-}

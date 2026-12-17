@@ -91,7 +91,7 @@ canvas, video { display: block; }
 .nav-icon:hover { background: rgba(255, 255, 255, 0.18); }
 .nav-icon svg { width: 15px; height: 15px; }
 .nav-menu-text { display: inline-block; min-width: 40px; text-align: center; }
-.nav-logo { position: absolute; left: 50%; transform: translateX(-50%); font-family: var(--serif); font-size: 17px; font-weight: 600; letter-spacing: -0.01em; white-space: nowrap; }
+.nav-logo { position: absolute; left: 50%; transform: translateX(-50%); font-family: var(--sans); font-size: 17px; font-weight: 650; letter-spacing: -0.02em; white-space: nowrap; }
 
 .menu { position: fixed; inset: 0; z-index: 700; background: #000; display: flex; flex-direction: column; justify-content: space-between; padding: 110px var(--pad) var(--pad); }
 .menu-links { display: flex; flex-direction: column; }
@@ -141,6 +141,7 @@ canvas, video { display: block; }
 /* ---------------- About ---------------- */
 .about-second { max-width: 620px; margin-top: clamp(32px, 4vw, 56px); color: var(--fg-2); font-size: 18px; line-height: 1.55; }
 .about-second p { margin: 0; }
+.about-block { margin-top: clamp(96px, 12vw, 180px); }
 
 /* ---------------- Focus tracks ---------------- */
 .tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; position: relative; }
@@ -161,24 +162,6 @@ canvas, video { display: block; }
 .tracks-join { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; margin-top: 8px; }
 .tracks-join i { flex: 1; height: 1px; background: linear-gradient(90deg, var(--line-2), var(--accent), var(--line-2)); transform-origin: center; }
 .tracks-join span { font-size: 13px; font-weight: 600; color: var(--accent); order: -1; }
-
-/* ---------------- Path tree ---------------- */
-.path-sub { font-size: 18px; margin: 0; max-width: 560px; }
-.tree { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; }
-.t-node {
-  font-size: 15px; line-height: 1.25; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line-2);
-  background: var(--raise); text-align: center; position: relative; z-index: 1;
-}
-.t-root { font-weight: 600; border-color: var(--fg-2); }
-.t-split, .t-merge { width: 100%; height: clamp(48px, 6vw, 72px); display: block; overflow: visible; }
-.t-split path, .t-merge path { fill: none; stroke: var(--line-2); stroke-width: 1.2; vector-effect: non-scaling-stroke; stroke-dasharray: 1; }
-.t-branches { width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
-.t-branch { display: flex; flex-direction: column; align-items: center; }
-.t-head { margin: 0 0 2px; padding: 4px 0; }
-.t-line { display: block; width: 1px; height: clamp(18px, 2.4vw, 28px); background: var(--line-2); transform-origin: top; }
-.t-trunk { display: flex; flex-direction: column; align-items: center; }
-.t-big { font-size: clamp(17px, 1.6vw, 21px); font-weight: 600; padding: 12px 22px; border-color: var(--fg-2); }
-.t-final { background: var(--accent); color: #000; border-color: var(--accent); font-weight: 650; }
 
 /* ---------------- Selected research ---------------- */
 .work-list { display: grid; gap: clamp(56px, 7vw, 104px); }
@@ -216,6 +199,9 @@ canvas, video { display: block; }
 .row-group { padding: 26px 0; border-bottom: 1px solid var(--line); }
 .row-group h3 { font-weight: 600; font-size: clamp(20px, 1.7vw, 26px); letter-spacing: -0.025em; margin: 10px 0 6px; }
 .row-group p.muted { margin: 0 0 2px; font-size: 15px; }
+.media-link { transition: color .3s; }
+.media-link:hover { color: var(--accent); }
+.media-link .arrow { font-size: .7em; vertical-align: .15em; color: var(--fg-2); }
 .row-group h3.sm { font-size: clamp(18px, 1.4vw, 21px); margin-top: 0; }
 .page + .page { padding-top: 0; }
 .mods { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px; }
@@ -287,9 +273,6 @@ canvas, video { display: block; }
   .nav-logo { font-size: 15px; }
   .hero-corner-r { display: none; }
   .work-media { aspect-ratio: 4 / 3; }
-  .t-node { font-size: 12.5px; padding: 8px 10px; }
-  .t-branch { padding: 0 4px; }
-  .t-big { font-size: 15px; }
   .foot-links a { grid-template-columns: 1fr; gap: 2px; }
   .menu-foot span { margin-left: 0; }
   .drawer-body dl > div { grid-template-columns: 1fr; gap: 2px; }

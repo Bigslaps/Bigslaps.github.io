@@ -5,7 +5,7 @@ import Cursor from './components/Cursor'
 import Loader from './components/Loader'
 import Nav from './components/Nav'
 import Hero from './components/Hero'
-import { About, Focus, Path, Research, Conferences, Courses } from './components/Sections'
+import { About, Research, Conferences, Courses } from './components/Sections'
 import Footer from './components/Footer'
 import Drawer from './components/Drawer'
 
@@ -32,12 +32,10 @@ export default function App() {
       <Nav ready={ready} />
       <main>
         <Hero ready={ready} />
-        <Focus onOpen={setActive} />
+        <About onOpen={setActive} />
         <Research onOpen={setActive} />
         <Conferences />
         <Courses />
-        <About />
-        <Path />
       </main>
       <Footer />
       <Drawer project={active} onClose={close} />

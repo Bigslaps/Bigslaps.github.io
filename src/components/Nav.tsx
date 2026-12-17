@@ -4,11 +4,10 @@ import { person } from '../data'
 
 const links = [
   { label: 'Home', href: '#top' },
-  { label: 'Focus', href: '#focus' },
-  { label: 'Research', href: '#research' },
-  { label: 'Conferences', href: '#conferences' },
-  { label: 'Courses', href: '#courses' },
   { label: 'About', href: '#about' },
+  { label: 'Research', href: '#research' },
+  { label: 'Conferences & Media', href: '#conferences' },
+  { label: 'Courses', href: '#courses' },
   { label: 'Contact', href: '#contact' },
 ]
 
