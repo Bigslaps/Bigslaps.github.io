@@ -15,7 +15,7 @@ permalink: /
     </div>
   </div>
   <nav class="menu-links" aria-label="Explore the site">
-    <a href="/research/">Research</a>
+    <a href="/research/?v=research-fan-2">Research</a>
     <a href="/conferences/">Conferences</a>
     <a href="/courses/">Courses</a>
     <a href="/about/">About</a>

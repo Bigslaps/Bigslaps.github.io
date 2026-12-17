@@ -3,8 +3,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title | escape }} · Arnav Singhal</title>
 <meta name="description" content="{{ site.description | escape }}">
-<link rel="stylesheet" href="/assets/css/site.css">
-{% if page.url == '/research/' %}<script defer src="/assets/js/site.js"></script>{% endif %}
+<link rel="stylesheet" href="/assets/css/site.css?v=research-fan-2">
+{% if page.url == '/research/' %}<script defer src="/assets/js/site.js?v=research-fan-2"></script>{% endif %}
 </head><body{% if page.url == '/' %} class="home-body"{% endif %}><a class="skip" href="#main">Skip to content</a>
 {% unless page.url == '/' %}<header class="site-header"><a class="return" href="/">Menu</a><a class="signature" href="/">Arnav Singhal</a></header>{% endunless %}
 <main id="main" class="{% if page.url == '/' %}menu-page{% elsif page.url == '/research/' %}research-page{% endif %}">{{ content }}</main>
