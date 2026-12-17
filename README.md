@@ -1,12 +1,28 @@
-# Arnav Singhal research website
+# arnav singhal — personal site
 
-This is a GitHub Pages site built with Jekyll. Research descriptions live in `_data/research.yml`, the page content lives in `index.md`, and visual styling lives in `assets/css/site.css`.
+React + Vite, with GSAP (ScrollTrigger) for animation, Lenis for smooth scroll,
+and WebGL shaders for the animated project visuals.
 
-## Publish with GitHub Pages
+## Run locally
 
-1. Create a GitHub repository named `<your-github-username>.github.io`.
-2. Add these project files to the repository and push them to the `main` branch.
-3. In the repository, open **Settings → Pages** and select **Deploy from a branch**, then select `main` and `/ (root)`.
-4. GitHub Pages will publish the site at `https://<your-github-username>.github.io`.
+    npm install
+    npm run dev        # http://localhost:5173
 
-The site uses Jekyll's built-in GitHub Pages support. No image files are required.
+## Edit content
+
+Everything (bio, projects, focus areas, conferences, course, links) is in `src/data.ts`.
+
+## Use a real video for a project
+
+Put the file in `public/videos/` and set `video: '/videos/your-file.mp4'` on that
+project in `src/data.ts`. It replaces the generated visual everywhere.
+
+## Deploy
+
+Pushing to `main` builds and deploys through `.github/workflows/deploy.yml`
+(repo Settings → Pages → Source: **GitHub Actions**).
+
+The address depends on the repo name. A repo named `<username>.github.io` is
+served at `https://<username>.github.io/`; any other name is served at
+`https://<username>.github.io/<repo-name>/`. The workflow detects this and sets
+the base path automatically.
