@@ -3,8 +3,8 @@ import { gsap, useGSAP } from '../lib/motion'
 import { ScrubWords, MaskText, FadeUp } from './Reveal'
 import { about, projects, tracks, conferences, media, course, type Project, type Category } from '../data'
 
-/* ---------- About: intro and research agenda in one section ---------- */
-export function About({ onOpen }: { onOpen: (p: Project) => void }) {
+/* ---------- About: bio with the two fields folded in ---------- */
+export function About() {
   return (
     <section className="section about" id="about">
       <div className="container split">
@@ -12,56 +12,18 @@ export function About({ onOpen }: { onOpen: (p: Project) => void }) {
         <div>
           <ScrubWords className="lead" text={about[0]} />
           <FadeUp className="about-second"><p>{about[1]}</p></FadeUp>
-        </div>
-      </div>
-      <Focus onOpen={onOpen} />
-    </section>
-  )
-}
-
-/* ---------- Focus: two lenses on economics ---------- */
-function Focus({ onOpen }: { onOpen: (p: Project) => void }) {
-  const root = useRef<HTMLDivElement>(null)
-  useGSAP(() => {
-    gsap.from('.track', { opacity: 0, y: 40, duration: 1.2, ease: 'expo.out', stagger: 0.12, scrollTrigger: { trigger: '.tracks', start: 'top 80%' } })
-    gsap.fromTo('.tracks-join i', { scaleX: 0 }, { scaleX: 1, ease: 'none', scrollTrigger: { trigger: '.tracks', start: 'top 75%', end: 'top 35%', scrub: true } })
-  }, { scope: root })
-
-  return (
-    <div ref={root} className="about-block focus" id="focus">
-      <div className="container">
-        <div className="split head">
-          <p className="eyebrow">Agenda</p>
-          <div>
-            <MaskText className="display-md" text="Research agenda." />
-            <ScrubWords className="lead" text="One question connects my work: how public decisions about infrastructure and taxation shape the economic geography of communities. I study it through public economics and urban and spatial economics." />
+          <div className="about-fields">
+            {tracks.map((t) => (
+              <FadeUp key={t.id} className="about-field">
+                <p className="ruby-label">{t.kicker}</p>
+                <h3>{t.title}</h3>
+                <p>{t.body}</p>
+              </FadeUp>
+            ))}
           </div>
         </div>
-        <div className="tracks">
-          {tracks.map((t) => (
-            <article key={t.id} className={`track track-${t.id}`}>
-              <div className="track-top">
-                <span className="track-num">{t.num}</span>
-                <span className="ruby-label">{t.kicker}</span>
-              </div>
-              <h3>{t.title}</h3>
-              <p className="track-body">{t.body}</p>
-              <ul className="track-methods">{t.methods.map((m) => <li key={m}>{m}</li>)}</ul>
-              <ul className="track-projects">
-                {projects.filter((p) => p.track === t.id).map((p) => (
-                  <li key={p.id}>
-                    <button onClick={() => onOpen(p)} data-cursor="open" data-cursor-label="Open">
-                      <span>{p.title}</span><span className="arrow" aria-hidden="true">→</span>
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            </article>
-          ))}
-          <div className="tracks-join" aria-hidden="true"><i /><span>Economics</span></div>
-        </div>
       </div>
-    </div>
+    </section>
   )
 }
 

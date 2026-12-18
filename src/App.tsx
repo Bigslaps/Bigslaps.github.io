@@ -32,7 +32,7 @@ export default function App() {
       <Nav ready={ready} />
       <main>
         <Hero ready={ready} />
-        <About onOpen={setActive} />
+        <About />
         <Research onOpen={setActive} />
         <Conferences />
         <Courses />

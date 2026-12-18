@@ -141,27 +141,12 @@ canvas, video { display: block; }
 /* ---------------- About ---------------- */
 .about-second { max-width: 620px; margin-top: clamp(32px, 4vw, 56px); color: var(--fg-2); font-size: 18px; line-height: 1.55; }
 .about-second p { margin: 0; }
-.about-block { margin-top: clamp(96px, 12vw, 180px); }
 
 /* ---------------- Focus tracks ---------------- */
-.tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; position: relative; }
-.track { padding: clamp(24px, 3vw, 40px); border: 1px solid var(--line); border-radius: 16px; background: var(--raise); display: flex; flex-direction: column; transition: border-color .4s; }
-.track:hover { border-color: var(--line-2); }
-.track-top { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; margin-bottom: clamp(36px, 5vw, 72px); }
-.track-num { font-size: 13px; color: var(--fg-3); font-variant-numeric: tabular-nums; }
-.track h3 { font-weight: 650; font-size: clamp(30px, 3.2vw, 48px); letter-spacing: -0.04em; line-height: 1; margin: 0 0 18px; }
-.track-body { color: var(--fg-2); font-size: 17px; line-height: 1.55; margin: 0 0 22px; max-width: 520px; }
-.track-methods { list-style: none; margin: 0 0 28px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
-.track-methods li { font-size: 13px; color: var(--fg-2); padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; }
-.track-projects { list-style: none; margin: auto 0 0; padding: 0; border-top: 1px solid var(--line); }
-.track-projects li { border-bottom: 1px solid var(--line); }
-.track-projects button { width: 100%; display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; font-size: 15px; transition: color .3s, padding .5s var(--ease); }
-.track-projects button .arrow { color: var(--fg-3); transition: transform .5s var(--ease), color .3s; }
-.track-projects button:hover { padding-left: 6px; }
-.track-projects button:hover .arrow { transform: translateX(4px); color: var(--accent); }
-.tracks-join { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; margin-top: 8px; }
-.tracks-join i { flex: 1; height: 1px; background: linear-gradient(90deg, var(--line-2), var(--accent), var(--line-2)); transform-origin: center; }
-.tracks-join span { font-size: 13px; font-weight: 600; color: var(--accent); order: -1; }
+.about-fields { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 4vw, 56px); margin-top: clamp(48px, 6vw, 80px); padding-top: clamp(28px, 3vw, 40px); border-top: 1px solid var(--line); }
+.about-field h3 { font-weight: 650; font-size: clamp(22px, 2vw, 28px); letter-spacing: -0.03em; line-height: 1.1; margin: 10px 0 12px; }
+.about-field > p:not(.ruby-label) { color: var(--fg-2); font-size: 16px; line-height: 1.55; margin: 0; }
+@media (max-width: 860px) { .about-fields { grid-template-columns: 1fr; } }
 
 /* ---------------- Selected research ---------------- */
 .work-list { display: grid; gap: clamp(56px, 7vw, 104px); }
@@ -257,7 +242,6 @@ canvas, video { display: block; }
   .hero-slot { width: 100%; height: auto; flex: none; min-height: 140px; align-self: stretch; }
   .split { grid-template-columns: 1fr; }
   .sticky-head { position: static; }
-  .tracks { grid-template-columns: 1fr; }
   .work-caption { grid-template-columns: 1fr; }
   .work-num { display: none; }
   .work-meta { text-align: left; }
