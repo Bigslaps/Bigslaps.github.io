@@ -42,6 +42,7 @@ export default function Hero({ ready }: { ready: boolean }) {
       { left: 0, top: 0, width: () => pin.clientWidth, height: () => pin.clientHeight, borderRadius: 0, ease: 'power2.inOut', duration: 1 }, 0)
       .to('.hero-head', { yPercent: -40, opacity: 0, ease: 'power2.in', duration: 0.45 }, 0)
       .to('.hero-corner', { opacity: 0, duration: 0.2 }, 0)
+      .fromTo('.hero-scrim', { opacity: 0 }, { opacity: 1, duration: 0.3, ease: 'none' }, 0.6)
       .fromTo('.hero-overlay .ov', { y: 50, opacity: 0 }, { y: 0, opacity: 1, stagger: 0.06, duration: 0.3, ease: 'power3.out' }, 0.66)
 
     const onResize = () => ScrollTrigger.refresh()
@@ -76,6 +77,7 @@ export default function Hero({ ready }: { ready: boolean }) {
 
         <div className="hero-media" data-cursor="scroll" data-cursor-label="Scroll">
           <div className="hero-media-inner"><ShaderMedia visual={0} interactive viewportSized /></div>
+          <div className="hero-scrim" aria-hidden="true" />
           <div className="hero-overlay container">
             <p className="eyebrow ov">{person.field} · {person.lenses}</p>
             <p className="hero-overlay-text ov">{person.statement}</p>
