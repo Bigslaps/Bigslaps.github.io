@@ -26,3 +26,17 @@ The address depends on the repo name. A repo named `<username>.github.io` is
 served at `https://<username>.github.io/`; any other name is served at
 `https://<username>.github.io/<repo-name>/`. The workflow detects this and sets
 the base path automatically.
+
+### Stanford copy (web.stanford.edu/~arnavsgl/)
+
+The Stanford copy does not update on its own. After a change, run:
+
+```bash
+npm run deploy:stanford
+```
+
+It builds the site for `/~arnavsgl/` into `dist-stanford/`, then uploads it to
+your AFS `WWW` folder through `rice.stanford.edu`. You'll be asked for your
+SUNet password and a Duo approval. The new files go into a temporary folder
+first and replace the live site only once the upload has finished. Set
+`SUNET=<id>` to upload to a different account.
