@@ -8,7 +8,12 @@ export function About() {
   return (
     <section className="section about" id="about">
       <div className="container split">
-        <div className="sticky-head"><MaskText className="display-md" text="About" /></div>
+        <div className="sticky-head">
+          <MaskText className="display-md" text="About" />
+          <FadeUp className="about-photo">
+            <img src={`${import.meta.env.BASE_URL}arnav-singhal.jpg`} alt="Portrait of Arnav Singhal" width={560} height={836} loading="lazy" decoding="async" />
+          </FadeUp>
+        </div>
         <div>
           <ScrubWords className="lead" text={about[0]} />
           <FadeUp className="about-second"><p>{about[1]}</p></FadeUp>

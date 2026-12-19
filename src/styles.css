@@ -46,6 +46,8 @@ canvas, video { display: block; }
 .display-md { font-weight: 650; font-size: clamp(36px, 4.6vw, 68px); line-height: 1.02; letter-spacing: -0.04em; margin: 0 0 24px; max-width: 980px; }
 .display-lg { font-weight: 650; font-size: clamp(64px, 10vw, 150px); line-height: .95; letter-spacing: -0.05em; margin: 0 0 18px; }
 .sticky-head { align-self: start; position: sticky; top: 100px; }
+.about-photo { margin-top: clamp(24px, 3vw, 40px); max-width: 260px; }
+.about-photo img { display: block; width: 100%; height: auto; aspect-ratio: 560 / 836; object-fit: cover; border-radius: 14px; border: 1px solid var(--line); filter: grayscale(0.15); }
 
 /* ---------------- Cursor ---------------- */
 .cursor-dot, .cursor-ring { position: fixed; left: 0; top: 0; pointer-events: none; z-index: 9999; opacity: 0; }
@@ -244,6 +246,7 @@ canvas, video { display: block; }
   .hero-slot { width: 100%; height: auto; flex: none; min-height: 140px; align-self: stretch; }
   .split { grid-template-columns: 1fr; }
   .sticky-head { position: static; }
+  .about-photo { max-width: 200px; }
   .work-caption { grid-template-columns: 1fr; }
   .work-num { display: none; }
   .work-meta { text-align: left; }
